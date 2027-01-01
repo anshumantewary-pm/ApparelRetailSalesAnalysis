@@ -1,1 +1,1 @@
-# Apparel-Retail-and-Sales-Analysis
+# ApparelRetailSalesAnalysis
